@@ -4,7 +4,8 @@ export const SITE = {
   name: "Travelingo",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
   description:
-    "Plan a day-by-day trip in minutes. Travelingo builds an itinerary around your dates, budget and travel style, then lets you edit every stop.",
+    // Keep under ~125 characters: social previews truncate longer descriptions.
+    "Plan a day-by-day trip in minutes: an itinerary built around your dates, budget and travel style, with every stop editable.",
 };
 
 /** Base Open Graph fields. A page that sets `openGraph` replaces the parent's, so spread this in. */

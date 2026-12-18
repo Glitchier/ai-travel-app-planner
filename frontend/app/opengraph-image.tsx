@@ -15,7 +15,7 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          padding: 80,
+          padding: 72,
           background: "#3b82f6",
           color: "#fdfdfd",
         }}
@@ -26,6 +26,20 @@ export default function Image() {
           <div style={{ fontSize: 88, lineHeight: 1.1, letterSpacing: "-0.04em" }}>planned in minutes.</div>
           <div style={{ marginTop: 32, fontSize: 32, opacity: 0.8 }}>
             Day-by-day itineraries with places, times, costs and a map.
+          </div>
+          <div
+            style={{
+              display: "flex",
+              alignSelf: "flex-start",
+              marginTop: 40,
+              padding: "16px 32px",
+              borderRadius: 999,
+              background: "#fdfdfd",
+              color: "#1d4ed8",
+              fontSize: 30,
+            }}
+          >
+            Start planning, free →
           </div>
         </div>
       </div>
