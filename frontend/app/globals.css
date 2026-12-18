@@ -237,6 +237,6 @@
 /* Frosted card floating over photography. */
 @utility glass {
   background: color-mix(in oklab, var(--card) 72%, transparent);
-  backdrop-filter: blur(16px) saturate(1.4);
-  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  /* Via @apply: hand-written backdrop-filter + -webkit- pairs lose the standard property in the production build. */
+  @apply backdrop-blur-md backdrop-saturate-140;
 }

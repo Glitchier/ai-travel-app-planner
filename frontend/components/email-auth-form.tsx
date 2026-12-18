@@ -120,15 +120,11 @@ export function DemoLogin({ next }: { next: string }) {
   }
 
   return (
-    <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-muted p-4">
-      <div className="text-sm">
-        <p className="font-medium">Just looking around?</p>
-        <p className="text-muted-foreground">Explore sample trips with the demo account. No sign-up needed.</p>
-      </div>
-      <Button variant="secondary" onClick={signIn} disabled={pending}>
-        {pending ? <Spinner /> : <IconPlayerPlay data-icon="inline-start" />} Try the demo
+    <div className="space-y-2">
+      <Button variant="secondary" className="w-full" onClick={signIn} disabled={pending}>
+        {pending ? <Spinner /> : <IconPlayerPlay data-icon="inline-start" />} Try the demo, no sign-up needed
       </Button>
-      {error && <p role="alert" className="w-full text-sm text-destructive">{error}</p>}
+      {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
     </div>
   );
 }

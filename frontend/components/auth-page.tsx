@@ -43,8 +43,8 @@ export async function AuthPage({
   const keepNext = rawNext ? `?next=${encodeURIComponent(next)}` : "";
 
   return (
-    <div className="space-y-8">
-      <div className="space-y-4">
+    <div className="space-y-6">
+      <div className="space-y-3">
         <Eyebrow>{c.eyebrow}</Eyebrow>
         <h1 className="text-4xl leading-[1.05] font-normal tracking-[-0.04em]">
           {c.title} <span className="font-display tracking-normal">Travelingo</span>
@@ -61,7 +61,7 @@ export async function AuthPage({
       )}
 
       {isAuthConfigured ? (
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-4">
           <DemoLogin next={next} />
           <EmailAuthForm mode={mode} next={next} />
           <FieldSeparator className="my-0">or continue with</FieldSeparator>
