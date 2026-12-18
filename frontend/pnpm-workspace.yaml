@@ -1,0 +1,17 @@
+# Only these dependencies may run install scripts.
+allowBuilds:
+  sharp: true
+  unrs-resolver: true
+  msw: false
+
+# Force patched versions of vulnerable transitive (build/lint-time) deps.
+# Revisit when upstream ranges move past these (check with `pnpm audit`).
+overrides:
+  cross-spawn@>=7 <7.1.1: ^7.1.1
+  brace-expansion@<2: ^1.1.21
+  brace-expansion@>=4 <6: ^5.0.12
+  minimatch@>=7 <12: ^11.0.8
+  source-map-js: ^1.2.2
+  zod@4: ^4.6.6
+  "@babel/core": ^7.29.6
+  baseline-browser-mapping: ^2.11.0

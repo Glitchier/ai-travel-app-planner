@@ -1,0 +1,194 @@
+{
+  "_comment": "Hand-written sample trips for the demo account. Dates are offsets from the day the seed runs. Costs are rough estimates, like the AI's.",
+  "saved_destinations": ["cape-town", "hanoi", "queenstown"],
+  "trips": [
+    {
+      "trip": {
+        "destination": "Kyoto", "origin": "Tokyo", "round_trip": true,
+        "start_offset": 10, "days": 4, "travelers": 2,
+        "budget_amount": 300000, "currency": "JPY", "travel_style": "balanced", "pace": "moderate",
+        "accommodation": "Boutique hotel or ryokan", "transport": "Trains and walking",
+        "special_requirements": "One of us is vegetarian.",
+        "shared": true
+      },
+      "roadmap": {
+        "summary": "A loop from a base in Gion: Higashiyama on arrival, a Nara day trip, Arashiyama in the west, then the Philosopher's Path before the train home.",
+        "outbound": {"from_place": "Tokyo", "to_place": "Kyoto", "mode": "Shinkansen (Nozomi)", "duration": "2 h 15 min", "est_cost": 28000, "notes": "Reserve seats on the right-hand side (seat E) for Mt Fuji views."},
+        "days": [
+          {"day_number": 1, "title": "Arrival and Higashiyama", "base": "Gion, Kyoto", "highlights": ["Nishiki Market", "Kiyomizu-dera", "Pontocho alley"]},
+          {"day_number": 2, "title": "Fushimi Inari and Nara", "base": "Gion, Kyoto", "highlights": ["Fushimi Inari at sunrise", "Todai-ji", "Nara Park deer"]},
+          {"day_number": 3, "title": "Arashiyama and the Golden Pavilion", "base": "Gion, Kyoto", "highlights": ["Bamboo Grove", "Tenryu-ji garden", "Kinkaku-ji"]},
+          {"day_number": 4, "title": "Philosopher's Path and home", "base": "Tokyo", "highlights": ["Ginkaku-ji", "Philosopher's Path", "Nanzen-ji"]}
+        ],
+        "return_leg": {"from_place": "Kyoto", "to_place": "Tokyo", "mode": "Shinkansen (Nozomi)", "duration": "2 h 15 min", "est_cost": 28000, "notes": "Pick up an ekiben (station lunch box) at Kyoto Station for the ride."}
+      },
+      "itinerary": {
+        "title": "4 days of temples, gardens and food in Kyoto",
+        "summary": "Kyoto's greatest hits at a comfortable pace: early starts at the busiest shrines, a day trip to Nara's deer park, and evenings in Gion and Pontocho. Vegetarian-friendly meals are picked for each day.",
+        "dest_lat": 35.0116, "dest_lng": 135.7681,
+        "accommodation_per_night": 22000,
+        "other_costs": 6000,
+        "budget_notes": "Accommodation assumes a mid-range hotel in Gion for two. Other costs cover IC-card bus rides and a pocket Wi-Fi. Japan has no tipping.",
+        "tips": [
+          "Get an ICOCA card at Kyoto Station: it works on trains, buses and in convenience stores.",
+          "Visit Fushimi Inari and the Bamboo Grove before 8am to beat the tour groups.",
+          "Ask for 'shojin ryori' for Buddhist vegetarian cooking; many temples in Arashiyama serve it.",
+          "Carry cash: smaller restaurants and temple entry desks often don't take cards.",
+          "Don't photograph geiko or maiko in Gion's private lanes; it's now banned and fined.",
+          "City buses are slow at rush hour; the subway plus a short walk is often quicker."
+        ],
+        "days": [
+          {"day_number": 1, "title": "Arrival and Higashiyama", "summary": "Train in from Tokyo, lunch at Nishiki Market, then the hillside temples and lanes of Higashiyama before dinner in Pontocho.", "items": [
+            {"kind": "transport", "title": "Shinkansen Tokyo to Kyoto", "description": "Nozomi service, about 2 h 15 min.", "start_time": "09:00", "end_time": "11:15", "location_name": "Kyoto Station", "lat": 34.9858, "lng": 135.7588, "est_cost": 28000},
+            {"kind": "lodging", "title": "Check in near Gion-Shijo", "description": "Drop bags; most hotels hold luggage before check-in.", "start_time": "11:45", "end_time": "12:15", "location_name": "Gion-Shijo", "lat": 35.0037, "lng": 135.7726, "est_cost": 0},
+            {"kind": "restaurant", "title": "Lunch at Nishiki Market", "description": "Graze on tofu doughnuts, pickles and yuba from the stalls.", "start_time": "12:30", "end_time": "13:30", "location_name": "Nishiki Market", "lat": 35.005, "lng": 135.7649, "est_cost": 4000},
+            {"kind": "attraction", "title": "Kiyomizu-dera", "description": "The wooden stage over the hillside gives the classic view across the city.", "start_time": "14:30", "end_time": "16:00", "location_name": "Kiyomizu-dera, Higashiyama", "lat": 34.9949, "lng": 135.785, "est_cost": 800},
+            {"kind": "activity", "title": "Sannenzaka and Ninenzaka lanes", "description": "Stone-paved slopes of tea houses and craft shops leading down towards Gion.", "start_time": "16:00", "end_time": "17:30", "location_name": "Sannenzaka", "lat": 34.9965, "lng": 135.7807, "est_cost": 0},
+            {"kind": "restaurant", "title": "Dinner in Pontocho alley", "description": "Narrow lantern-lit lane by the Kamo River; look for places with vegetable tempura.", "start_time": "19:00", "end_time": "20:30", "location_name": "Pontocho", "lat": 35.005, "lng": 135.7708, "est_cost": 9000}
+          ]},
+          {"day_number": 2, "title": "Fushimi Inari and Nara", "summary": "Sunrise walk through the torii gates, then a train south to Nara's giant Buddha and free-roaming deer.", "items": [
+            {"kind": "attraction", "title": "Fushimi Inari Taisha", "description": "Thousands of vermilion torii gates; walk up to the Yotsutsuji viewpoint and back.", "start_time": "07:00", "end_time": "09:30", "location_name": "Fushimi Inari", "lat": 34.9671, "lng": 135.7727, "est_cost": 0},
+            {"kind": "transport", "title": "JR Nara Line to Nara", "description": "Miyakoji rapid, about 45 minutes.", "start_time": "10:00", "end_time": "10:50", "location_name": "JR Nara Station", "lat": 34.6809, "lng": 135.8196, "est_cost": 1440},
+            {"kind": "attraction", "title": "Todai-ji", "description": "One of the world's largest wooden buildings, home to a 15 m bronze Buddha.", "start_time": "11:15", "end_time": "12:45", "location_name": "Todai-ji, Nara", "lat": 34.689, "lng": 135.8398, "est_cost": 1600},
+            {"kind": "activity", "title": "Nara Park", "description": "Bow to the deer and they often bow back. Crackers are sold in the park.", "start_time": "12:45", "end_time": "13:45", "location_name": "Nara Park", "lat": 34.6851, "lng": 135.843, "est_cost": 400},
+            {"kind": "restaurant", "title": "Lunch in Naramachi", "description": "Old merchant quarter with small cafes and kakinoha-zushi.", "start_time": "14:00", "end_time": "15:00", "location_name": "Naramachi", "lat": 34.6775, "lng": 135.8285, "est_cost": 3000},
+            {"kind": "transport", "title": "Train back to Kyoto", "description": null, "start_time": "16:30", "end_time": "17:20", "location_name": "Kyoto Station", "lat": 34.9858, "lng": 135.7588, "est_cost": 1440},
+            {"kind": "restaurant", "title": "Ramen at Kyoto Station", "description": "Kyoto Ramen Koji on the 10th floor has a dozen shops; a few do vegetable broth.", "start_time": "19:00", "end_time": "20:00", "location_name": "Kyoto Ramen Koji", "lat": 34.9851, "lng": 135.7585, "est_cost": 2400}
+          ]},
+          {"day_number": 3, "title": "Arashiyama and the Golden Pavilion", "summary": "Bamboo groves and a Zen garden in the west, a tofu lunch by the river, then the gold-leaf pavilion in the afternoon light.", "items": [
+            {"kind": "transport", "title": "JR Sagano Line to Saga-Arashiyama", "description": null, "start_time": "07:30", "end_time": "07:50", "location_name": "Saga-Arashiyama Station", "lat": 35.0181, "lng": 135.681, "est_cost": 480},
+            {"kind": "attraction", "title": "Arashiyama Bamboo Grove", "description": "Best before 8:30am, when the path is still quiet.", "start_time": "08:00", "end_time": "09:00", "location_name": "Arashiyama", "lat": 35.017, "lng": 135.6713, "est_cost": 0},
+            {"kind": "attraction", "title": "Tenryu-ji garden", "description": "A 14th-century Zen landscape garden with the hills as borrowed scenery.", "start_time": "09:00", "end_time": "10:00", "location_name": "Tenryu-ji", "lat": 35.0156, "lng": 135.6738, "est_cost": 1000},
+            {"kind": "activity", "title": "Togetsukyo Bridge and riverside", "description": "Stroll the Katsura River; rowing boats are for hire in warmer months.", "start_time": "10:30", "end_time": "11:30", "location_name": "Togetsukyo Bridge", "lat": 35.0129, "lng": 135.6777, "est_cost": 0},
+            {"kind": "restaurant", "title": "Yudofu lunch", "description": "Simmered tofu, a local speciality that's naturally vegetarian.", "start_time": "12:00", "end_time": "13:00", "location_name": "Arashiyama", "lat": 35.015, "lng": 135.677, "est_cost": 6000},
+            {"kind": "attraction", "title": "Kinkaku-ji (Golden Pavilion)", "description": "Gold-leaf pavilion reflected in its pond; the afternoon light is best.", "start_time": "14:30", "end_time": "15:30", "location_name": "Kinkaku-ji", "lat": 35.0394, "lng": 135.7292, "est_cost": 1000},
+            {"kind": "restaurant", "title": "Kaiseki dinner in Gion", "description": "A seasonal multi-course dinner; book ahead and ask for the vegetarian course.", "start_time": "19:00", "end_time": "21:00", "location_name": "Gion", "lat": 35.0037, "lng": 135.7788, "est_cost": 30000}
+          ]},
+          {"day_number": 4, "title": "Philosopher's Path and home", "summary": "A gentle morning along the canal between two temples, lunch nearby, then the afternoon train back to Tokyo.", "items": [
+            {"kind": "attraction", "title": "Ginkaku-ji (Silver Pavilion)", "description": "Raked sand garden and moss paths; quieter than its golden twin.", "start_time": "08:30", "end_time": "09:30", "location_name": "Ginkaku-ji", "lat": 35.027, "lng": 135.7982, "est_cost": 1000},
+            {"kind": "activity", "title": "Philosopher's Path", "description": "A 2 km canal-side walk lined with cherry trees and small shrines.", "start_time": "09:30", "end_time": "11:00", "location_name": "Philosopher's Path", "lat": 35.023, "lng": 135.7945, "est_cost": 0},
+            {"kind": "attraction", "title": "Nanzen-ji", "description": "Climb the Sanmon gate and find the brick aqueduct behind the temple.", "start_time": "11:00", "end_time": "12:00", "location_name": "Nanzen-ji", "lat": 35.011, "lng": 135.7944, "est_cost": 1200},
+            {"kind": "restaurant", "title": "Lunch in Okazaki", "description": "Cafes around the museums and the big torii of Heian Shrine.", "start_time": "12:30", "end_time": "13:30", "location_name": "Okazaki", "lat": 35.013, "lng": 135.783, "est_cost": 3500},
+            {"kind": "transport", "title": "Shinkansen Kyoto to Tokyo", "description": null, "start_time": "15:30", "end_time": "17:45", "location_name": "Kyoto Station", "lat": 34.9858, "lng": 135.7588, "est_cost": 28000}
+          ]}
+        ]
+      },
+      "packing": [
+        {"category": "Documents & money", "items": [
+          {"name": "Passport", "quantity": 1, "unit": "piece", "per_person": true, "essential": true, "bag": "carry_on", "note": ""},
+          {"name": "Cash in yen (about ¥30,000)", "quantity": 1, "unit": "set", "per_person": true, "essential": true, "bag": "carry_on", "note": "Temples and small restaurants are often cash-only"},
+          {"name": "ICOCA or Suica IC card", "quantity": 1, "unit": "piece", "per_person": true, "essential": false, "bag": "carry_on", "note": "Trains, buses and convenience stores"}
+        ]},
+        {"category": "Clothing", "items": [
+          {"name": "Breathable T-shirts", "quantity": 4, "unit": "piece", "per_person": true, "essential": true, "bag": "checked", "note": ""},
+          {"name": "Light trousers or long skirt", "quantity": 2, "unit": "piece", "per_person": true, "essential": true, "bag": "checked", "note": "Covered legs for temple visits"},
+          {"name": "Packable rain jacket", "quantity": 1, "unit": "piece", "per_person": true, "essential": true, "bag": "wear", "note": "Showers are common in Kyoto"},
+          {"name": "Socks without holes", "quantity": 5, "unit": "pair", "per_person": true, "essential": true, "bag": "checked", "note": "Shoes come off in temples and ryokan"}
+        ]},
+        {"category": "Footwear", "items": [
+          {"name": "Comfortable walking shoes", "quantity": 1, "unit": "pair", "per_person": true, "essential": true, "bag": "wear", "note": "15,000+ steps a day, Fushimi Inari is uphill"},
+          {"name": "Slip-on shoes", "quantity": 1, "unit": "pair", "per_person": true, "essential": false, "bag": "checked", "note": "Quick on and off at temple entrances"}
+        ]},
+        {"category": "Health & medical", "items": [
+          {"name": "Personal prescription medicines", "quantity": 1, "unit": "set", "per_person": true, "essential": true, "bag": "carry_on", "note": "Some common medicines are restricted in Japan"},
+          {"name": "Blister plasters", "quantity": 1, "unit": "pack", "per_person": false, "essential": false, "bag": "carry_on", "note": ""}
+        ]},
+        {"category": "Toiletries & personal care", "items": [
+          {"name": "Small hand towel", "quantity": 1, "unit": "piece", "per_person": true, "essential": false, "bag": "carry_on", "note": "Many public toilets have no paper towels"},
+          {"name": "Sunscreen SPF 50", "quantity": 1, "unit": "tube", "per_person": false, "essential": false, "bag": "checked", "note": ""}
+        ]},
+        {"category": "Electronics", "items": [
+          {"name": "Phone and charger", "quantity": 1, "unit": "set", "per_person": true, "essential": true, "bag": "carry_on", "note": ""},
+          {"name": "Power bank", "quantity": 1, "unit": "piece", "per_person": false, "essential": true, "bag": "carry_on", "note": "Maps and translation drain batteries fast"},
+          {"name": "Type A plug adapter", "quantity": 1, "unit": "piece", "per_person": false, "essential": true, "bag": "carry_on", "note": "Japan uses two flat pins, 100 V"}
+        ]},
+        {"category": "Gear: day trips", "items": [
+          {"name": "Small daypack", "quantity": 1, "unit": "piece", "per_person": true, "essential": true, "bag": "carry_on", "note": ""},
+          {"name": "Coin purse", "quantity": 1, "unit": "piece", "per_person": true, "essential": false, "bag": "carry_on", "note": "You'll collect a lot of ¥100 coins"},
+          {"name": "Foldable shopping bag", "quantity": 1, "unit": "piece", "per_person": false, "essential": false, "bag": "checked", "note": "Rubbish bins are rare; carry your waste"}
+        ]}
+      ]
+    },
+    {
+      "trip": {
+        "destination": "Lisbon", "origin": null, "round_trip": false,
+        "start_offset": -75, "days": 3, "travelers": 1,
+        "budget_amount": 900, "currency": "EUR", "travel_style": "comfort", "pace": "relaxed",
+        "accommodation": "Hotel in Baixa", "transport": "Trams and trains",
+        "special_requirements": null,
+        "shared": false
+      },
+      "roadmap": null,
+      "itinerary": {
+        "title": "3 relaxed days in Lisbon and Sintra",
+        "summary": "Hilltop views and fado in Alfama, custard tarts and monuments in Belém, and a day among Sintra's palaces.",
+        "dest_lat": 38.7223, "dest_lng": -9.1393,
+        "accommodation_per_night": 140,
+        "other_costs": 30,
+        "budget_notes": "A comfortable hotel in Baixa. Other costs cover a Viva Viagem card and small tips.",
+        "tips": [
+          "Load a Viva Viagem card with 'zapping' credit: it's cheaper than single tickets on trams and trains.",
+          "Tram 28 is packed by 10am; ride it early or walk the same route.",
+          "Lisbon's cobbles are slippery; wear shoes with grip.",
+          "Bread and olives put on the table aren't free; send them back if you don't want them.",
+          "Go to Sintra on a weekday and see Pena Palace first, before the coaches arrive."
+        ],
+        "days": [
+          {"day_number": 1, "title": "Alfama and the castle", "summary": "Climb through Lisbon's oldest quarter to the castle walls, then fado over dinner.", "items": [
+            {"kind": "lodging", "title": "Check in in Baixa", "description": null, "start_time": "11:00", "end_time": "11:30", "location_name": "Baixa", "lat": 38.7107, "lng": -9.1376, "est_cost": 0},
+            {"kind": "transport", "title": "Tram 28 to Graça", "description": "The classic yellow tram through Alfama's narrow streets.", "start_time": "12:00", "end_time": "12:30", "location_name": "Martim Moniz", "lat": 38.716, "lng": -9.1357, "est_cost": 3.1},
+            {"kind": "attraction", "title": "Castelo de São Jorge", "description": "Moorish castle walls with the best panorama of the city.", "start_time": "13:00", "end_time": "15:00", "location_name": "Castelo de São Jorge", "lat": 38.7139, "lng": -9.1335, "est_cost": 15},
+            {"kind": "activity", "title": "Miradouro de Santa Luzia", "description": "Tiled terrace overlooking Alfama's rooftops and the Tagus.", "start_time": "15:15", "end_time": "16:00", "location_name": "Santa Luzia", "lat": 38.7119, "lng": -9.1302, "est_cost": 0},
+            {"kind": "restaurant", "title": "Dinner with live fado", "description": "Small Alfama taverns with fado; book ahead.", "start_time": "20:00", "end_time": "22:30", "location_name": "Alfama", "lat": 38.7115, "lng": -9.129, "est_cost": 55}
+          ]},
+          {"day_number": 2, "title": "Belém", "summary": "Monuments of the Age of Discovery and the original custard tarts.", "items": [
+            {"kind": "transport", "title": "Tram 15 to Belém", "description": null, "start_time": "09:30", "end_time": "10:00", "location_name": "Belém", "lat": 38.6979, "lng": -9.2065, "est_cost": 3.1},
+            {"kind": "attraction", "title": "Jerónimos Monastery", "description": "Manueline cloisters carved with ropes and sea creatures.", "start_time": "10:00", "end_time": "11:30", "location_name": "Jerónimos Monastery", "lat": 38.6979, "lng": -9.2068, "est_cost": 18},
+            {"kind": "restaurant", "title": "Pastéis de Belém", "description": "The 1837 bakery behind Lisbon's famous custard tart.", "start_time": "11:30", "end_time": "12:15", "location_name": "Pastéis de Belém", "lat": 38.6975, "lng": -9.2032, "est_cost": 6},
+            {"kind": "attraction", "title": "Belém Tower", "description": "16th-century fortress on the river.", "start_time": "12:45", "end_time": "13:45", "location_name": "Torre de Belém", "lat": 38.6916, "lng": -9.216, "est_cost": 10},
+            {"kind": "activity", "title": "Riverside walk past MAAT", "description": "Flat waterfront path back towards the city.", "start_time": "14:00", "end_time": "15:30", "location_name": "MAAT", "lat": 38.6957, "lng": -9.1945, "est_cost": 0},
+            {"kind": "restaurant", "title": "Dinner at Time Out Market", "description": "Food hall with stalls from well-known Lisbon chefs.", "start_time": "19:30", "end_time": "21:00", "location_name": "Cais do Sodré", "lat": 38.7069, "lng": -9.1458, "est_cost": 25}
+          ]},
+          {"day_number": 3, "title": "Sintra day trip", "summary": "Fairy-tale palaces in the hills, then a farewell dinner in Bairro Alto.", "items": [
+            {"kind": "transport", "title": "Train Rossio to Sintra", "description": "About 40 minutes.", "start_time": "08:30", "end_time": "09:15", "location_name": "Sintra Station", "lat": 38.7987, "lng": -9.388, "est_cost": 2.4},
+            {"kind": "attraction", "title": "Pena Palace", "description": "Bright red and yellow Romanticist palace on a hilltop.", "start_time": "09:45", "end_time": "12:00", "location_name": "Pena Palace", "lat": 38.7876, "lng": -9.3906, "est_cost": 20},
+            {"kind": "restaurant", "title": "Travesseiros at Piriquita", "description": "Flaky almond pastries, a Sintra speciality.", "start_time": "12:30", "end_time": "13:15", "location_name": "Piriquita, Sintra", "lat": 38.7975, "lng": -9.3905, "est_cost": 8},
+            {"kind": "attraction", "title": "Quinta da Regaleira", "description": "Gardens with grottoes and the spiral Initiation Well.", "start_time": "13:30", "end_time": "15:30", "location_name": "Quinta da Regaleira", "lat": 38.7963, "lng": -9.3961, "est_cost": 15},
+            {"kind": "transport", "title": "Train back to Lisbon", "description": null, "start_time": "16:30", "end_time": "17:15", "location_name": "Rossio", "lat": 38.7142, "lng": -9.1407, "est_cost": 2.4},
+            {"kind": "restaurant", "title": "Farewell dinner in Bairro Alto", "description": null, "start_time": "20:00", "end_time": "21:30", "location_name": "Bairro Alto", "lat": 38.713, "lng": -9.145, "est_cost": 40}
+          ]}
+        ]
+      },
+      "packing": [
+        {"category": "Documents & money", "items": [
+          {"name": "ID card or passport", "quantity": 1, "unit": "piece", "per_person": true, "essential": true, "bag": "carry_on", "note": ""},
+          {"name": "Contactless bank card", "quantity": 1, "unit": "piece", "per_person": true, "essential": true, "bag": "carry_on", "note": ""}
+        ]},
+        {"category": "Clothing", "items": [
+          {"name": "Light layers", "quantity": 3, "unit": "piece", "per_person": true, "essential": true, "bag": "checked", "note": "Sintra is several degrees cooler than Lisbon"},
+          {"name": "Windproof jacket", "quantity": 1, "unit": "piece", "per_person": true, "essential": true, "bag": "wear", "note": "Breezy viewpoints and riverside"}
+        ]},
+        {"category": "Footwear", "items": [
+          {"name": "Trainers with good grip", "quantity": 1, "unit": "pair", "per_person": true, "essential": true, "bag": "wear", "note": "Steep, slippery cobbles"}
+        ]},
+        {"category": "Electronics", "items": [
+          {"name": "Phone and charger", "quantity": 1, "unit": "set", "per_person": true, "essential": true, "bag": "carry_on", "note": ""},
+          {"name": "Type F plug adapter", "quantity": 1, "unit": "piece", "per_person": false, "essential": false, "bag": "carry_on", "note": "Only if you're coming from outside mainland Europe"}
+        ]}
+      ]
+    },
+    {
+      "trip": {
+        "destination": "Reykjavik", "origin": "London", "round_trip": true,
+        "start_offset": 45, "days": 5, "travelers": 2,
+        "budget_amount": 4000, "currency": "USD", "travel_style": "comfort", "pace": "moderate",
+        "accommodation": null, "transport": "Rental car",
+        "special_requirements": "Hoping to see the northern lights.",
+        "shared": false
+      },
+      "roadmap": null,
+      "itinerary": null,
+      "packing": null
+    }
+  ]
+}

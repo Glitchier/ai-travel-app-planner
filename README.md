@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Travelingo: AI Travel Planner
 
-## Getting Started
+Plan a trip in a few steps and the AI drafts a day-by-day itinerary. You can then edit it, follow it on an animated route diagram with a budget breakdown and packing list, ask the assistant about it, and share a read-only link.
 
-First, run the development server:
+| Part | Stack |
+|---|---|
+| `frontend/` | Next.js 16 (App Router), React 19, Tailwind v4, shadcn/ui, TanStack Query, React Hook Form + Zod |
+| `backend/` | FastAPI, SQLAlchemy 2 (async) + Alembic, Python 3.12 via uv |
+| Data and auth | Supabase Postgres and Supabase Auth (Google and GitHub sign-in) |
+| AI | Google Gemini free tier by default (`gemini-3.5-flash-lite`), or Claude |
 
+## Requirements
+- Node.js ≥ 22.18 and pnpm ≥ 12. **Use pnpm only**, never npm or yarn.
+- [uv](https://docs.astral.sh/uv/). It installs Python 3.12 for you.
+- A Supabase project and a free Gemini API key. Without either, the app still runs and shows a "not configured" state where that service is needed.
+
+## 1. Supabase setup
+1. Create a project.
+2. **Authentication → Sign In / Providers**: enable Google and GitHub. For each, create an OAuth app with the callback URL `https://<project-ref>.supabase.co/auth/v1/callback`.
+3. **Authentication → URL Configuration**: set Site URL to `http://localhost:3000` and add `http://localhost:3000/auth/callback` to Redirect URLs. Add your production URLs too.
+
+## 2. Configure
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cp frontend/.env.example frontend/.env.local
+cp backend/.env.example backend/.env
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Variable | Where to get it |
+|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Supabase → **Connect → Framework** (the publishable key starts with `sb_publishable_`) |
+| `NEXT_PUBLIC_API_URL` | The backend URL, `http://localhost:8000` locally |
+| `NEXT_PUBLIC_SITE_URL` | Public origin of the site (`http://localhost:3000` locally). Used for canonical URLs, Open Graph tags, the sitemap and robots.txt |
+| `DATABASE_URL` | Supabase → **Connect → Direct → Session pooler** (port 5432). Change `postgresql://` to `postgresql+asyncpg://` and fill in the database password (reset it under **Project Settings → Database** if lost). The transaction pooler (6543) does not work |
+| `SUPABASE_URL` | Same as `NEXT_PUBLIC_SUPABASE_URL` |
+| `SUPABASE_SECRET_KEY` | Supabase → **Project Settings → API Keys → Secret keys** (`sb_secret_...`). Only used to delete accounts |
+| `CORS_ORIGINS` | The frontend origin(s), comma-separated: `http://localhost:3000` |
+| `AI_PROVIDER`, `GEMINI_API_KEY`, `GEMINI_MODEL` | `gemini`, a free key from https://aistudio.google.com/apikey, and the model (`gemini-3.5-flash-lite`; AI Studio lists the models your key can use) |
+| `ENVIRONMENT` | `development`, or `production` (hides `/docs`) |
+| `DEMO_EMAIL` | Optional. Email of the shared demo login; that account can't be deleted from the app |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Optional backend settings have working defaults: `RATE_GENERATE_PER_HOUR` (10), `RATE_CHAT_PER_HOUR` (60), `AI_TIMEOUT_SECONDS` (180), `SUPABASE_JWT_SECRET` (legacy projects only), and for Claude `ANTHROPIC_API_KEY` and `AI_MODEL`. Real `.env` files are git-ignored.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 3. Run
+```bash
+# terminal 1: backend
+cd backend
+uv sync
+uv run alembic upgrade head        # creates tables, enums, RLS
+uv run uvicorn app.main:create_app --factory --reload --port 8000
+# API docs (non-production): http://localhost:8000/docs
 
-## Learn More
+# terminal 2: frontend
+cd frontend
+pnpm install
+pnpm dev                           # http://localhost:3000
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Checks
+```bash
+cd frontend && pnpm typecheck && pnpm lint && pnpm test && pnpm build
+cd backend && uv run ruff check . && uv run pytest -q
+```
+Backend tests run against a throwaway PostgreSQL started by `pgserver`, with a fake AI and test JWTs. They never read `backend/.env`, so no real Supabase or AI calls are made.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploying
+Step-by-step guide (Vercel + Render + Supabase, free tiers, demo account): [DEPLOY.md](DEPLOY.md).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Production notes
+- Set `ENVIRONMENT=production`, `CORS_ORIGINS` to your site, `NEXT_PUBLIC_API_URL` to the deployed API, and `NEXT_PUBLIC_SITE_URL` to the site's public URL.
+- SEO: `robots.txt`, `sitemap.xml` (public pages plus every destination) and a default Open Graph image are generated by the frontend. Signed-in pages, login and share links are `noindex`.
+- Optional shared demo login: create it with `backend/scripts/seed_demo.py` and set `DEMO_EMAIL` on the backend so it can't be deleted ([DEPLOY.md](DEPLOY.md#5-demo-account)).
+- **Gemini free tier:** the daily quota is per Google project and fairly low, and Google may use free-tier prompts to improve its models. Use a paid key for real users.
+- Generation runs as an in-process background task. Run one API worker per instance, or move it to a job queue before scaling out.
+- Destination photos are from Wikimedia Commons (CC BY / CC BY-SA). Keep the credits visible.
+- Itineraries are AI estimates. Prices, hours and coordinates can be wrong, and the UI says so.

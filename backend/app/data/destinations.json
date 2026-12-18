@@ -1,0 +1,694 @@
+[
+  {
+    "slug": "kyoto",
+    "name": "Kyoto",
+    "country": "Japan",
+    "region": "Asia",
+    "tagline": "Temples, tea houses and lantern-lit lanes",
+    "best_months": [
+      3,
+      4,
+      10,
+      11
+    ],
+    "tags": [
+      "culture",
+      "history",
+      "food",
+      "gardens"
+    ],
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "description": "Japan's imperial capital for over a thousand years, Kyoto holds some 1,600 temples, wooden machiya townhouses and meticulously kept gardens. Mornings are best for the famous sights before tour groups arrive; evenings belong to Gion's lantern-lit streets and small kaiseki restaurants.",
+    "highlights": [
+      {
+        "name": "Fushimi Inari Taisha",
+        "kind": "attraction",
+        "description": "Thousands of vermilion torii gates winding up Mount Inari. Go at dawn."
+      },
+      {
+        "name": "Arashiyama Bamboo Grove",
+        "kind": "attraction",
+        "description": "Towering bamboo paths in western Kyoto, best combined with Tenryu-ji garden."
+      },
+      {
+        "name": "Nishiki Market",
+        "kind": "food",
+        "description": "Covered market street for pickles, tamagoyaki, yuba and matcha sweets."
+      },
+      {
+        "name": "Higashiyama & Gion",
+        "kind": "activity",
+        "description": "Preserved lanes from Kiyomizu-dera down to the teahouse district."
+      }
+    ],
+    "tips": [
+      "Buy an ICOCA card for buses and trains; city buses get crowded, so mix in subway and walking.",
+      "Many temples close around 16:30–17:00. Plan the big sights early.",
+      "Cherry-blossom and autumn-leaf weeks book out months ahead."
+    ],
+    "typical_daily_cost": {
+      "budget": 70,
+      "mid": 160,
+      "luxury": 450,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg/1920px-Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg",
+    "image_credit": {
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
+      "caption": "Yasaka-dori and the Yasaka Pagoda"
+    }
+  },
+  {
+    "slug": "lisbon",
+    "name": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "tagline": "Hills, trams and Atlantic light",
+    "best_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "tags": [
+      "city",
+      "food",
+      "nightlife",
+      "history"
+    ],
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "description": "Lisbon spills over seven hills to the Tagus estuary: tiled façades, viewpoints (miradouros) at every turn, and a food scene that runs from bifanas to Michelin stars. Sintra and the Cascais coast are easy day trips by train.",
+    "highlights": [
+      {
+        "name": "Alfama",
+        "kind": "activity",
+        "description": "The oldest quarter: steep alleys, fado houses and the São Jorge castle above."
+      },
+      {
+        "name": "Belém",
+        "kind": "attraction",
+        "description": "Jerónimos Monastery, the Belém Tower and the original pastéis de nata."
+      },
+      {
+        "name": "Time Out Market",
+        "kind": "food",
+        "description": "A food hall gathering many of the city's well-known kitchens."
+      },
+      {
+        "name": "Sintra",
+        "kind": "activity",
+        "description": "Romantic palaces in forested hills, 40 minutes by train."
+      }
+    ],
+    "tips": [
+      "Tram 28 is scenic but packed. Ride it early or walk the route.",
+      "Wear shoes with grip; the limestone pavements are slippery.",
+      "Dinner starts late, around 20:00–21:00."
+    ],
+    "typical_daily_cost": {
+      "budget": 65,
+      "mid": 140,
+      "luxury": 380,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/View_of_Lisbon_from_S%C3%A3o_Pedro_de_Alc%C3%A2ntara%2C_20250604_1609_9354.jpg/1920px-View_of_Lisbon_from_S%C3%A3o_Pedro_de_Alc%C3%A2ntara%2C_20250604_1609_9354.jpg",
+    "image_credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Lisbon_from_S%C3%A3o_Pedro_de_Alc%C3%A2ntara,_20250604_1609_9354.jpg",
+      "caption": "View from Miradouro de São Pedro de Alcântara"
+    }
+  },
+  {
+    "slug": "reykjavik",
+    "name": "Reykjavík",
+    "country": "Iceland",
+    "region": "Europe",
+    "tagline": "Gateway to glaciers, geysers and northern lights",
+    "best_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "tags": [
+      "nature",
+      "adventure",
+      "road trip",
+      "hot springs"
+    ],
+    "lat": 64.1466,
+    "lng": -21.9426,
+    "description": "Iceland's compact, colourful capital is the base for the Golden Circle, the south-coast waterfalls and geothermal lagoons. Summer brings near-endless daylight; winter trades it for aurora chances.",
+    "highlights": [
+      {
+        "name": "Golden Circle",
+        "kind": "activity",
+        "description": "Þingvellir, the Geysir area and Gullfoss in one day loop."
+      },
+      {
+        "name": "Hallgrímskirkja",
+        "kind": "attraction",
+        "description": "The city's landmark church with a tower view over the rooftops."
+      },
+      {
+        "name": "South Coast",
+        "kind": "activity",
+        "description": "Seljalandsfoss, Skógafoss and black-sand Reynisfjara beach."
+      },
+      {
+        "name": "Geothermal pools",
+        "kind": "activity",
+        "description": "Neighbourhood pools and lagoons, a local daily ritual."
+      }
+    ],
+    "tips": [
+      "Weather changes fast. Pack layers and a waterproof shell year-round.",
+      "Never turn your back on the waves at Reynisfjara.",
+      "Groceries cost far less than restaurants; many travellers self-cater."
+    ],
+    "typical_daily_cost": {
+      "budget": 130,
+      "mid": 260,
+      "luxury": 600,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1227_5721.jpg/1920px-View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1227_5721.jpg",
+    "image_credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja,_20230507_1227_5721.jpg",
+      "caption": "Reykjavík from Hallgrímskirkja"
+    }
+  },
+  {
+    "slug": "marrakech",
+    "name": "Marrakech",
+    "country": "Morocco",
+    "region": "Africa",
+    "tagline": "Souks, riads and the Atlas on the horizon",
+    "best_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "tags": [
+      "culture",
+      "markets",
+      "food",
+      "architecture"
+    ],
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "description": "Marrakech's medina is a maze of souks, artisans' workshops and hidden riads around tiled courtyards. Djemaa el-Fna square changes from juice stalls by day to smoky food grills by night, and the Atlas Mountains are a short drive away.",
+    "highlights": [
+      {
+        "name": "Djemaa el-Fna",
+        "kind": "attraction",
+        "description": "The central square, best at dusk as the food stalls fire up."
+      },
+      {
+        "name": "Jardin Majorelle",
+        "kind": "attraction",
+        "description": "Cobalt-blue garden and villa once owned by Yves Saint Laurent."
+      },
+      {
+        "name": "Bahia Palace",
+        "kind": "attraction",
+        "description": "19th-century palace of carved cedar, zellige and courtyards."
+      },
+      {
+        "name": "Atlas day trip",
+        "kind": "activity",
+        "description": "Imlil or the Ourika Valley for Berber villages and hikes."
+      }
+    ],
+    "tips": [
+      "Agree on taxi fares before getting in, or use the petit-taxi meter.",
+      "Haggling is expected in the souks. Start low and stay friendly.",
+      "Dress modestly in the medina; carry small change."
+    ],
+    "typical_daily_cost": {
+      "budget": 45,
+      "mid": 110,
+      "luxury": 350,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Oriental_hanging_lanterns._Souk_Haddadine%2C_Marrakech_Medina_%28%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF%D9%8A%D9%86_%D9%85%D8%B1%D8%A7%D9%83%D8%B4%29.jpg/1920px-Oriental_hanging_lanterns._Souk_Haddadine%2C_Marrakech_Medina_%28%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF%D9%8A%D9%86_%D9%85%D8%B1%D8%A7%D9%83%D8%B4%29.jpg",
+    "image_credit": {
+      "author": "Petar Milošević",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oriental_hanging_lanterns._Souk_Haddadine,_Marrakech_Medina_(%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF%D9%8A%D9%86_%D9%85%D8%B1%D8%A7%D9%83%D8%B4).jpg",
+      "caption": "Lanterns in Souk Haddadine"
+    }
+  },
+  {
+    "slug": "cape-town",
+    "name": "Cape Town",
+    "country": "South Africa",
+    "region": "Africa",
+    "tagline": "Mountain, ocean and winelands in one city",
+    "best_months": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "tags": [
+      "nature",
+      "food",
+      "wine",
+      "beaches"
+    ],
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "description": "Few cities sit in scenery like Cape Town's: Table Mountain above, two oceans below, and the Stellenbosch and Franschhoek winelands within an hour. Cape Point and the Boulders penguin colony make a classic peninsula day.",
+    "highlights": [
+      {
+        "name": "Table Mountain",
+        "kind": "attraction",
+        "description": "Cable car or hike up for views over the city and Lion's Head."
+      },
+      {
+        "name": "Cape Peninsula",
+        "kind": "activity",
+        "description": "Chapman's Peak drive, Boulders Beach penguins and Cape Point."
+      },
+      {
+        "name": "V&A Waterfront",
+        "kind": "food",
+        "description": "Harbour dining, markets and the ferry to Robben Island."
+      },
+      {
+        "name": "Winelands",
+        "kind": "activity",
+        "description": "Tastings in Stellenbosch and Franschhoek."
+      }
+    ],
+    "tips": [
+      "The cable car closes in strong wind; keep that day flexible.",
+      "Use registered taxis or ride-hailing after dark.",
+      "Book Robben Island tours well in advance."
+    ],
+    "typical_daily_cost": {
+      "budget": 55,
+      "mid": 120,
+      "luxury": 380,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cape_Town_%28ZA%29%2C_Table_Mountain%2C_Blick_auf_Lion%27s_Head_--_2024_--_2761.jpg/1920px-Cape_Town_%28ZA%29%2C_Table_Mountain%2C_Blick_auf_Lion%27s_Head_--_2024_--_2761.jpg",
+    "image_credit": {
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Table_Mountain,_Blick_auf_Lion%27s_Head_--_2024_--_2761.jpg",
+      "caption": "Lion's Head from Table Mountain"
+    }
+  },
+  {
+    "slug": "santorini",
+    "name": "Santorini",
+    "country": "Greece",
+    "region": "Europe",
+    "tagline": "Caldera sunsets above the Aegean",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "tags": [
+      "islands",
+      "beaches",
+      "romance",
+      "food"
+    ],
+    "lat": 36.3932,
+    "lng": 25.4615,
+    "description": "A volcanic island ring around a sea-filled caldera, Santorini is known for whitewashed villages, blue domes and long sunsets from Oia and Imerovigli. Beyond the views there are volcanic beaches, Assyrtiko wineries and the Bronze Age site of Akrotiri.",
+    "highlights": [
+      {
+        "name": "Oia",
+        "kind": "attraction",
+        "description": "Blue-domed village on the northern tip; sunset is the main event."
+      },
+      {
+        "name": "Fira–Oia hike",
+        "kind": "activity",
+        "description": "About 10 km along the caldera rim, best in the morning."
+      },
+      {
+        "name": "Akrotiri",
+        "kind": "attraction",
+        "description": "Minoan-era town preserved under volcanic ash."
+      },
+      {
+        "name": "Wineries",
+        "kind": "food",
+        "description": "Tastings of Assyrtiko grown in basket-shaped vines."
+      }
+    ],
+    "tips": [
+      "Visit in shoulder season (May, late Sep–Oct) to avoid peak crowds and prices.",
+      "Sunset spots in Oia fill an hour early; Imerovigli is calmer.",
+      "Hire an ATV or car, as buses route through Fira."
+    ],
+    "typical_daily_cost": {
+      "budget": 90,
+      "mid": 220,
+      "luxury": 600,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg/1920px-1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+    "image_credit": {
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+      "caption": "The three domes of Oia"
+    }
+  },
+  {
+    "slug": "queenstown",
+    "name": "Queenstown",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "tagline": "Adventure capital on Lake Wakatipu",
+    "best_months": [
+      1,
+      2,
+      3,
+      12,
+      7,
+      8
+    ],
+    "tags": [
+      "adventure",
+      "nature",
+      "skiing",
+      "road trip"
+    ],
+    "lat": -45.0312,
+    "lng": 168.6626,
+    "description": "Set on Lake Wakatipu beneath the Remarkables, Queenstown is New Zealand's base for bungy, jet boats, skiing and some of the country's best hikes. Milford Sound and Glenorchy are within day-trip reach.",
+    "highlights": [
+      {
+        "name": "Milford Sound",
+        "kind": "activity",
+        "description": "Fiord cruise past waterfalls and sheer cliffs, a long but spectacular day."
+      },
+      {
+        "name": "Skyline Gondola",
+        "kind": "attraction",
+        "description": "Lake and mountain views plus the luge track."
+      },
+      {
+        "name": "Glenorchy road",
+        "kind": "activity",
+        "description": "One of the country's most scenic short drives."
+      },
+      {
+        "name": "Arrowtown",
+        "kind": "attraction",
+        "description": "Gold-rush village, glorious in autumn colour."
+      }
+    ],
+    "tips": [
+      "Book Milford Sound flights or cruises with weather flexibility.",
+      "Summer days are long. Plan hikes for early morning or evening light.",
+      "Ski season runs roughly June to September."
+    ],
+    "typical_daily_cost": {
+      "budget": 90,
+      "mid": 200,
+      "luxury": 500,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Queenstown_Bay_Lake_Wakatipu_01.jpg/1920px-Queenstown_Bay_Lake_Wakatipu_01.jpg",
+    "image_credit": {
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Queenstown_Bay_Lake_Wakatipu_01.jpg",
+      "caption": "Queenstown Bay, Lake Wakatipu"
+    }
+  },
+  {
+    "slug": "hanoi",
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "region": "Asia",
+    "tagline": "Street food and old-quarter energy",
+    "best_months": [
+      3,
+      4,
+      10,
+      11
+    ],
+    "tags": [
+      "food",
+      "culture",
+      "city",
+      "budget"
+    ],
+    "lat": 21.0278,
+    "lng": 105.8342,
+    "description": "Vietnam's capital mixes French-colonial boulevards, a dense Old Quarter and lakes ringed by temples. It is one of the world's great street-food cities and the jumping-off point for Ha Long Bay and Ninh Binh.",
+    "highlights": [
+      {
+        "name": "Hoan Kiem Lake",
+        "kind": "attraction",
+        "description": "Lake at the city's heart with the red Huc Bridge to Ngoc Son Temple."
+      },
+      {
+        "name": "Old Quarter food",
+        "kind": "food",
+        "description": "Pho, bun cha and egg coffee from tiny specialist stalls."
+      },
+      {
+        "name": "Temple of Literature",
+        "kind": "attraction",
+        "description": "Vietnam's first university, founded in 1070."
+      },
+      {
+        "name": "Ha Long Bay",
+        "kind": "activity",
+        "description": "Limestone karsts at sea; overnight cruises are best."
+      }
+    ],
+    "tips": [
+      "Cross streets at a steady pace; scooters flow around you.",
+      "Use Grab for fixed-price rides.",
+      "Winters (Dec–Feb) are cool and grey; bring a jacket."
+    ],
+    "typical_daily_cost": {
+      "budget": 30,
+      "mid": 70,
+      "luxury": 220,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Musical_group_on_The_Huc_Bridge_in_Hanoi%2C_20240123_1402_3331.jpg/1920px-Musical_group_on_The_Huc_Bridge_in_Hanoi%2C_20240123_1402_3331.jpg",
+    "image_credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Musical_group_on_The_Huc_Bridge_in_Hanoi,_20240123_1402_3331.jpg",
+      "caption": "The Huc Bridge, Hoan Kiem Lake"
+    }
+  },
+  {
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "country": "India",
+    "region": "Asia",
+    "tagline": "The Pink City of palaces and forts",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "tags": [
+      "history",
+      "architecture",
+      "culture",
+      "markets"
+    ],
+    "lat": 26.9124,
+    "lng": 75.7873,
+    "description": "Rajasthan's capital is a planned 18th-century city of rose-tinted façades, hilltop forts and bustling bazaars. With Delhi and Agra it forms India's Golden Triangle.",
+    "highlights": [
+      {
+        "name": "Amber Fort",
+        "kind": "attraction",
+        "description": "Hilltop fort-palace of mirrored halls overlooking Maota Lake."
+      },
+      {
+        "name": "Hawa Mahal",
+        "kind": "attraction",
+        "description": "The 'Palace of Winds' with its honeycomb sandstone façade."
+      },
+      {
+        "name": "City Palace & Jantar Mantar",
+        "kind": "attraction",
+        "description": "Royal residence next to an 18th-century astronomical observatory."
+      },
+      {
+        "name": "Johari & Bapu Bazaars",
+        "kind": "activity",
+        "description": "Textiles, block prints, gems and mojari shoes."
+      }
+    ],
+    "tips": [
+      "A composite ticket covers several monuments over two days.",
+      "Start at Amber Fort early to beat the heat and the queues.",
+      "Summers (Apr–Jun) are very hot; winter is peak season."
+    ],
+    "typical_daily_cost": {
+      "budget": 25,
+      "mid": 70,
+      "luxury": 300,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hawa_Mahal_east_facade_%2814-07-2022%29.jpg/1920px-Hawa_Mahal_east_facade_%2814-07-2022%29.jpg",
+    "image_credit": {
+      "author": "Chainwit.",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_east_facade_(14-07-2022).jpg",
+      "caption": "Hawa Mahal, east façade"
+    }
+  },
+  {
+    "slug": "banff",
+    "name": "Banff",
+    "country": "Canada",
+    "region": "North America",
+    "tagline": "Turquoise lakes in the Canadian Rockies",
+    "best_months": [
+      6,
+      7,
+      8,
+      9,
+      1,
+      2
+    ],
+    "tags": [
+      "nature",
+      "hiking",
+      "road trip",
+      "skiing"
+    ],
+    "lat": 51.1784,
+    "lng": -115.5708,
+    "description": "Canada's oldest national park is a landscape of glacier-fed lakes, peaks and wildlife. The Icefields Parkway north to Jasper is one of the world's great drives, and winter brings skiing at three resorts.",
+    "highlights": [
+      {
+        "name": "Moraine Lake",
+        "kind": "attraction",
+        "description": "Glacial-blue lake in the Valley of the Ten Peaks (shuttle access)."
+      },
+      {
+        "name": "Lake Louise",
+        "kind": "attraction",
+        "description": "Iconic lake with tea-house hikes above it."
+      },
+      {
+        "name": "Icefields Parkway",
+        "kind": "activity",
+        "description": "230 km of glaciers and viewpoints to Jasper."
+      },
+      {
+        "name": "Banff Gondola",
+        "kind": "attraction",
+        "description": "Ride up Sulphur Mountain for a ridge-top boardwalk."
+      }
+    ],
+    "tips": [
+      "Private vehicles can't drive to Moraine Lake. Book the Parks Canada shuttle.",
+      "A Parks Canada pass is required for every day in the park.",
+      "Carry bear spray on trails and know how to use it."
+    ],
+    "typical_daily_cost": {
+      "budget": 100,
+      "mid": 220,
+      "luxury": 550,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Moraine_Lake%2C_view_from_south_shore_20240823_1.jpg/1920px-Moraine_Lake%2C_view_from_south_shore_20240823_1.jpg",
+    "image_credit": {
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Moraine_Lake,_view_from_south_shore_20240823_1.jpg",
+      "caption": "Moraine Lake from the south shore"
+    }
+  },
+  {
+    "slug": "cusco",
+    "name": "Cusco & Machu Picchu",
+    "country": "Peru",
+    "region": "South America",
+    "tagline": "Inca capital and the citadel in the clouds",
+    "best_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "tags": [
+      "history",
+      "hiking",
+      "culture",
+      "adventure"
+    ],
+    "lat": -13.532,
+    "lng": -71.9675,
+    "description": "Cusco, the former Inca capital at 3,400 m, is the base for the Sacred Valley and Machu Picchu. Colonial churches sit on Inca stonework, and the surrounding valleys hold terraces, markets and ruins.",
+    "highlights": [
+      {
+        "name": "Machu Picchu",
+        "kind": "attraction",
+        "description": "The 15th-century citadel; timed entry tickets are required."
+      },
+      {
+        "name": "Sacred Valley",
+        "kind": "activity",
+        "description": "Pisac market, the Ollantaytambo fortress and Moray's terraces."
+      },
+      {
+        "name": "San Pedro Market",
+        "kind": "food",
+        "description": "Local market for juices, soups and Andean produce."
+      },
+      {
+        "name": "Rainbow Mountain",
+        "kind": "activity",
+        "description": "High-altitude day hike; acclimatise first."
+      }
+    ],
+    "tips": [
+      "Spend 1–2 days acclimatising before strenuous hikes.",
+      "Machu Picchu tickets and Inca Trail permits sell out; book early.",
+      "The dry season (May–Sep) has the clearest skies."
+    ],
+    "typical_daily_cost": {
+      "budget": 40,
+      "mid": 100,
+      "luxury": 350,
+      "currency": "USD"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_40.JPG/1920px-Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_40.JPG",
+    "image_credit": {
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_40.JPG",
+      "caption": "Machu Picchu"
+    }
+  }
+]
