@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { IconEye, IconEyeOff, IconMailCheck } from "@tabler/icons-react";
+import { IconEye, IconEyeOff, IconMailCheck, IconPlayerPlay } from "@tabler/icons-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Field, FieldLabel } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
+import { env } from "@/lib/env";
 import { getSupabaseBrowserClient } from "@/lib/supabase/client";
 
 export function EmailAuthForm({ mode, next }: { mode: "signin" | "signup"; next: string }) {
@@ -92,5 +93,42 @@ export function EmailAuthForm({ mode, next }: { mode: "signin" | "signup"; next:
         {pending && <Spinner />} {mode === "signin" ? "Sign in" : "Create account"}
       </Button>
     </form>
+  );
+}
+
+/** One-click sign-in to the shared demo account (seeded by backend/scripts/seed_demo.py). */
+export function DemoLogin({ next }: { next: string }) {
+  const router = useRouter();
+  const [pending, setPending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  if (!env.demoEmail || !env.demoPassword) return null;
+
+  async function signIn() {
+    setPending(true);
+    setError(null);
+    const { error } = await getSupabaseBrowserClient().auth.signInWithPassword({
+      email: env.demoEmail,
+      password: env.demoPassword,
+    });
+    if (error) {
+      setError("The demo account isn't available right now. Try again later.");
+      setPending(false);
+    } else {
+      router.replace(next);
+      router.refresh();
+    }
+  }
+
+  return (
+    <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-muted p-4">
+      <div className="text-sm">
+        <p className="font-medium">Just looking around?</p>
+        <p className="text-muted-foreground">Explore sample trips with the demo account. No sign-up needed.</p>
+      </div>
+      <Button variant="secondary" onClick={signIn} disabled={pending}>
+        {pending ? <Spinner /> : <IconPlayerPlay data-icon="inline-start" />} Try the demo
+      </Button>
+      {error && <p role="alert" className="w-full text-sm text-destructive">{error}</p>}
+    </div>
   );
 }

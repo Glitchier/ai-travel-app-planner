@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { IconAlertTriangle } from "@tabler/icons-react";
-import { EmailAuthForm } from "@/components/email-auth-form";
+import { DemoLogin, EmailAuthForm } from "@/components/email-auth-form";
 import { OAuthButtons } from "@/components/oauth-buttons";
 import { Eyebrow } from "@/components/page-header";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
@@ -62,6 +62,7 @@ export async function AuthPage({
 
       {isAuthConfigured ? (
         <div className="flex flex-col gap-6">
+          <DemoLogin next={next} />
           <EmailAuthForm mode={mode} next={next} />
           <FieldSeparator className="my-0">or continue with</FieldSeparator>
           <OAuthButtons next={next} />

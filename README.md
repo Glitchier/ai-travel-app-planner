@@ -30,6 +30,7 @@ cp backend/.env.example backend/.env
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Supabase → **Connect → Framework** (the publishable key starts with `sb_publishable_`) |
 | `NEXT_PUBLIC_API_URL` | The backend URL, `http://localhost:8000` locally |
 | `NEXT_PUBLIC_SITE_URL` | Public origin of the site (`http://localhost:3000` locally). Used for canonical URLs, Open Graph tags, the sitemap and robots.txt |
+| `NEXT_PUBLIC_DEMO_EMAIL`, `NEXT_PUBLIC_DEMO_PASSWORD` | Optional. The shared demo login; shows a one-click "Try the demo" button on sign-in. Public by design |
 | `DATABASE_URL` | Supabase → **Connect → Direct → Session pooler** (port 5432). Change `postgresql://` to `postgresql+asyncpg://` and fill in the database password (reset it under **Project Settings → Database** if lost). The transaction pooler (6543) does not work |
 | `SUPABASE_URL` | Same as `NEXT_PUBLIC_SUPABASE_URL` |
 | `SUPABASE_SECRET_KEY` | Supabase → **Project Settings → API Keys → Secret keys** (`sb_secret_...`). Only used to delete accounts |
