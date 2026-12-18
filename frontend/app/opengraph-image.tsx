@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 // Default social card for every route that doesn't set its own image.
@@ -5,7 +7,8 @@ export const alt = "Travelingo: AI travel planner";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export default function Image() {
+export default async function Image() {
+  const ICON = `data:image/svg+xml;base64,${(await readFile(join(process.cwd(), "app/icon.svg"))).toString("base64")}`;
   return new ImageResponse(
     (
       <div
@@ -20,7 +23,11 @@ export default function Image() {
           color: "#fdfdfd",
         }}
       >
-        <div style={{ fontSize: 40, opacity: 0.85 }}>Travelingo</div>
+        <div style={{ display: "flex", alignItems: "center", gap: 20, fontSize: 40 }}>
+          {/* eslint-disable-next-line @next/next/no-img-element -- ImageResponse needs a plain img */}
+          <img src={ICON} width={64} height={64} alt="" />
+          Travelingo
+        </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 88, lineHeight: 1, letterSpacing: "-0.04em" }}>Your whole trip,</div>
           <div style={{ fontSize: 88, lineHeight: 1.1, letterSpacing: "-0.04em" }}>planned in minutes.</div>
